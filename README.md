@@ -2,6 +2,8 @@
 
 [변경 기록(CHANGELOG)](CHANGELOG.md)
 
+[온디바이스 AI 5가지 과제 진행 현황](docs/five_tasks_status.md) · [D435 컴퓨터실 파인튜닝 결과](docs/d435_finetuning.md)
+
 RealSense D435 깊이 카메라를 손에 들고 방을 한 바퀴 훑으면, 라즈베리파이 5와 DEEPX DX-M1 NPU 보드가 다음 세 가지를 실시간으로 만들어 기억합니다.
 
 - **3D 지도:** 3D 점 지도, 바닥 점유 지도

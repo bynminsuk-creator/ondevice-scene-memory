@@ -1,0 +1,9 @@
+{
+  "candidate": "runs/d435/d435-partial-heads-calibrated-v2/epoch-06.pt",
+  "candidate_sha256": "4e474194c625d141d0ceddfd231b78f78f6790d3628d607e9412067bbc3823dc",
+  "selected_epoch": 6,
+  "qualified_on_val": true,
+  "selected_before_test": true,
+  "test_used_for_selection": false,
+  "deployed": false
+}

@@ -1,0 +1,165 @@
+{
+  "dxnn_compiled": false,
+  "board_measured": false,
+  "expected_dxcom": "2.4.1 (project DXRT 3.4 path)",
+  "seg_source_sha256": "48101fec37bf8cce6e10d76cf5143c0b9e9f6db0cf6dd1760dd4a229bfeb358e",
+  "bridge_source_sha256": "04514179aa75c30a0588152e9b751428d70bdd523030d54671b7a747f44f11bb",
+  "models": {
+    "baseline": {
+      "path": "data/segmentation/round2/npu/baseline-heads.onnx",
+      "source_sha256": "ec242882ddea4f19fccb919960b1279d3120387b336f9b23192243a08139518a",
+      "sha256": "e18ac5229fd5d06c21b53bc2c206c2e0c8878348ae00e0d5cd0b9c3f674e5878",
+      "output_shapes": [
+        [
+          1,
+          4,
+          80,
+          80
+        ],
+        [
+          1,
+          1,
+          80,
+          80
+        ],
+        [
+          1,
+          32,
+          80,
+          80
+        ],
+        [
+          1,
+          4,
+          40,
+          40
+        ],
+        [
+          1,
+          1,
+          40,
+          40
+        ],
+        [
+          1,
+          32,
+          40,
+          40
+        ],
+        [
+          1,
+          4,
+          20,
+          20
+        ],
+        [
+          1,
+          1,
+          20,
+          20
+        ],
+        [
+          1,
+          32,
+          20,
+          20
+        ],
+        [
+          1,
+          32,
+          160,
+          160
+        ]
+      ],
+      "topk_removed": true,
+      "production_rust_parity_images": 5,
+      "max_abs_errors": [
+        5.960464477539063e-08,
+        5.960464477539063e-08,
+        5.960464477539063e-08,
+        5.960464477539063e-08,
+        5.960464477539063e-08
+      ]
+    },
+    "candidate": {
+      "path": "data/segmentation/round2/npu/candidate-heads.onnx",
+      "source_sha256": "c2673707984af133663a7bc2df44c7136c4f9ac7e4523628415148d6d8ec1d15",
+      "sha256": "17d61c1f85c1693689bf3c458eacc692412d6d4c1f97cf1b47e2271e442e0827",
+      "output_shapes": [
+        [
+          1,
+          4,
+          80,
+          80
+        ],
+        [
+          1,
+          1,
+          80,
+          80
+        ],
+        [
+          1,
+          32,
+          80,
+          80
+        ],
+        [
+          1,
+          4,
+          40,
+          40
+        ],
+        [
+          1,
+          1,
+          40,
+          40
+        ],
+        [
+          1,
+          32,
+          40,
+          40
+        ],
+        [
+          1,
+          4,
+          20,
+          20
+        ],
+        [
+          1,
+          1,
+          20,
+          20
+        ],
+        [
+          1,
+          32,
+          20,
+          20
+        ],
+        [
+          1,
+          32,
+          160,
+          160
+        ]
+      ],
+      "topk_removed": true,
+      "production_rust_parity_images": 5,
+      "max_abs_errors": [
+        1.1920928955078125e-07,
+        2.9802322387695312e-08,
+        5.960464477539063e-08,
+        5.960464477539063e-08,
+        5.960464477539063e-08
+      ]
+    }
+  },
+  "calibration_images": 16,
+  "calibration_uses_dev_or_test": false,
+  "calibration_ready_for_production": false,
+  "reason": "Expand to representative camera frames before production quantization."
+}

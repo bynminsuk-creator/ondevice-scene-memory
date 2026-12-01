@@ -1,0 +1,45 @@
+{
+  "checkpoint": "runs/d435/d435-partial-heads-calibrated-v2/epoch-06.pt",
+  "checkpoint_sha256": "4e474194c625d141d0ceddfd231b78f78f6790d3628d607e9412067bbc3823dc",
+  "onnx": "runs/d435/d435-partial-heads-calibrated-v2/candidate-640.onnx",
+  "onnx_sha256": "b22a8a574074e713f1133b790155218b0ad72755f3cc6e1c9b1e883517d07873",
+  "output_shapes": [
+    [
+      1,
+      300,
+      38
+    ],
+    [
+      1,
+      32,
+      160,
+      160
+    ]
+  ],
+  "onnx_torch_max_abs_errors": [
+    [
+      0.0003662109375,
+      1.4781951904296875e-05
+    ],
+    [
+      0.0005340576171875,
+      2.0265579223632812e-05
+    ],
+    [
+      0.00054931640625,
+      2.4318695068359375e-05
+    ],
+    [
+      0.000152587890625,
+      1.8477439880371094e-05
+    ],
+    [
+      0.0001068115234375,
+      3.6597251892089844e-05
+    ]
+  ],
+  "detection_comparison": "conf>=0.1, Hungarian box matching tolerates TopK tie ordering",
+  "app_decoder_smoke_images": 5,
+  "board_compiled": false,
+  "adopted": false
+}

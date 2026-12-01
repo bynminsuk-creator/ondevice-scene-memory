@@ -1,0 +1,152 @@
+{
+  "pretrained": false,
+  "implementation": "Independent feature-only S0/S1 topology",
+  "device": "cpu",
+  "threads": 4,
+  "accuracy_measured": false,
+  "npu_compiled": false,
+  "models": {
+    "s0": {
+      "channels": [
+        128,
+        256,
+        1024
+      ],
+      "shapes": [
+        [
+          1,
+          128,
+          80,
+          80
+        ],
+        [
+          1,
+          256,
+          40,
+          40
+        ],
+        [
+          1,
+          1024,
+          20,
+          20
+        ]
+      ],
+      "fused_feature_parameters": 1053504,
+      "branch_fusion_max_abs_errors": [
+        8.195638656616211e-08,
+        7.450580596923828e-08,
+        5.960464477539063e-08
+      ],
+      "onnx_max_abs_errors": [
+        7.450580596923828e-08,
+        8.195638656616211e-08,
+        5.21540641784668e-08
+      ],
+      "onnx_ops": [
+        "Conv",
+        "Relu"
+      ],
+      "onnx_path": "data/segmentation/round2/mobileone/mobileone-s0-features-untrained.onnx",
+      "neck_output_shapes": [
+        [
+          1,
+          300,
+          38
+        ],
+        [
+          1,
+          32,
+          160,
+          160
+        ]
+      ],
+      "adapter_backbone_gradient_check": true,
+      "feature_cpu_ms": {
+        "p50": 33.91426300004241,
+        "p95": 34.143677200063394
+      },
+      "adapter_parameters": 311808,
+      "integrated_full_network_cpu_ms": {
+        "p50": 67.73035399987748,
+        "p95": 68.4702421999873
+      }
+    },
+    "s1": {
+      "channels": [
+        192,
+        512,
+        1280
+      ],
+      "shapes": [
+        [
+          1,
+          192,
+          80,
+          80
+        ],
+        [
+          1,
+          512,
+          40,
+          40
+        ],
+        [
+          1,
+          1280,
+          20,
+          20
+        ]
+      ],
+      "fused_feature_parameters": 3483840,
+      "branch_fusion_max_abs_errors": [
+        3.725290298461914e-08,
+        4.842877388000488e-08,
+        2.60770320892334e-08
+      ],
+      "onnx_max_abs_errors": [
+        3.725290298461914e-08,
+        5.587935447692871e-08,
+        2.60770320892334e-08
+      ],
+      "onnx_ops": [
+        "Conv",
+        "Relu"
+      ],
+      "onnx_path": "data/segmentation/round2/mobileone/mobileone-s1-features-untrained.onnx",
+      "neck_output_shapes": [
+        [
+          1,
+          300,
+          38
+        ],
+        [
+          1,
+          32,
+          160,
+          160
+        ]
+      ],
+      "adapter_backbone_gradient_check": true,
+      "feature_cpu_ms": {
+        "p50": 64.58181600009993,
+        "p95": 66.609040000003
+      },
+      "adapter_parameters": 418304,
+      "integrated_full_network_cpu_ms": {
+        "p50": 99.99088099993969,
+        "p95": 101.89790339986757
+      }
+    }
+  },
+  "baseline_full_network_cpu_ms": {
+    "p50": 51.207093000130044,
+    "p95": 55.91622829999778
+  },
+  "baseline_backbone_cpu_ms": {
+    "p50": 21.65961600007904,
+    "p95": 22.05131450002682
+  },
+  "baseline_backbone_parameters": 1361288,
+  "baseline_and_integrated_neck_fused": true
+}

@@ -1,0 +1,15 @@
+{
+  "loss": 1.4698790311813354,
+  "parts": [
+    0.06773658096790314,
+    1.7151517868041992,
+    0.10427878797054291,
+    0.0
+  ],
+  "assigned": 187,
+  "gradients_checked": true,
+  "unlabelled_image_not_hard_background": true,
+  "unlabelled_loss_at_teacher": 0.0,
+  "peak_vram_bytes": 985032192,
+  "weights_updated": false
+}

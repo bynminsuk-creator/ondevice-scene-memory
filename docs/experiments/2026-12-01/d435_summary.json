@@ -1,0 +1,111 @@
+{
+  "computer_lab_training_completed": true,
+  "epochs": 8,
+  "selected_epoch": 6,
+  "actual_computer_lab_training_images": 123,
+  "computer_lab_partial_instance_labels": 395,
+  "replay_source_images": 16,
+  "validation_images": 32,
+  "evaluation_session": "walk1",
+  "evaluation_images": 40,
+  "walk1_used_for_training": false,
+  "val_baseline": {
+    "gt": 136,
+    "predictions": 264,
+    "matched50": 100,
+    "matched75": 80,
+    "small_gt": 1,
+    "small_best_found50": 0
+  },
+  "val_candidate": {
+    "gt": 136,
+    "predictions": 373,
+    "matched50": 116,
+    "matched75": 100,
+    "small_gt": 1,
+    "small_best_found50": 0
+  },
+  "physical_test_posthoc": {
+    "instances": 10,
+    "images": 40,
+    "baseline": {
+      "0.1": {
+        "gt": 10,
+        "predictions": 638,
+        "matched50": 9,
+        "matched75": 6,
+        "small_gt": 2,
+        "small_best_found50": 2
+      },
+      "0.25": {
+        "gt": 10,
+        "predictions": 237,
+        "matched50": 7,
+        "matched75": 6,
+        "small_gt": 2,
+        "small_best_found50": 2
+      },
+      "0.35": {
+        "gt": 10,
+        "predictions": 114,
+        "matched50": 5,
+        "matched75": 4,
+        "small_gt": 2,
+        "small_best_found50": 1
+      },
+      "0.5": {
+        "gt": 10,
+        "predictions": 59,
+        "matched50": 4,
+        "matched75": 3,
+        "small_gt": 2,
+        "small_best_found50": 1
+      }
+    },
+    "candidate": {
+      "0.1": {
+        "gt": 10,
+        "predictions": 645,
+        "matched50": 10,
+        "matched75": 6,
+        "small_gt": 2,
+        "small_best_found50": 2
+      },
+      "0.25": {
+        "gt": 10,
+        "predictions": 277,
+        "matched50": 7,
+        "matched75": 6,
+        "small_gt": 2,
+        "small_best_found50": 2
+      },
+      "0.35": {
+        "gt": 10,
+        "predictions": 167,
+        "matched50": 5,
+        "matched75": 4,
+        "small_gt": 2,
+        "small_best_found50": 1
+      },
+      "0.5": {
+        "gt": 10,
+        "predictions": 98,
+        "matched50": 5,
+        "matched75": 4,
+        "small_gt": 2,
+        "small_best_found50": 1
+      }
+    },
+    "selected_checkpoint_sha256": "4e474194c625d141d0ceddfd231b78f78f6790d3628d607e9412067bbc3823dc",
+    "post_hoc_diagnostic": true,
+    "independent_benchmark": false,
+    "precision_mAP_not_measured": true,
+    "adopted": false,
+    "note": "Physical-object policy repaired after detecting screen-content errors. Frozen candidate was not retrained/reselected."
+  },
+  "candidate": "runs/d435/d435-partial-heads-calibrated-v2/epoch-06.pt",
+  "onnx": "runs/d435/d435-partial-heads-calibrated-v2/candidate-640.onnx",
+  "adopted": false,
+  "baseline_weights_unchanged": true,
+  "training_source_snapshot_verified": true
+}

@@ -1,0 +1,6 @@
+# Install torch/torchvision from https://download.pytorch.org/whl/cpu first.
+torch==2.14.1+cpu
+torchvision==0.29.2+cpu
+ultralytics==8.4.171
+onnx==1.23.2
+onnxslim==0.1.99

@@ -1,0 +1,7 @@
+{
+  "images": 240,
+  "instances": 628,
+  "hash_geometry_gate_checks_passed": true,
+  "partial_labels": true,
+  "expert_ground_truth": false
+}

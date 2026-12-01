@@ -1,0 +1,50 @@
+{
+  "model_comparison.json": {
+    "original_path": "data/segmentation/round2/model_comparison.json",
+    "sha256": "8d31200365ba4fbfdca3d6fed21776f1530849a784e9cb861e52454c602db0f4"
+  },
+  "mobileone_probe.json": {
+    "original_path": "data/segmentation/round2/mobileone/report.json",
+    "sha256": "6aac1ea813cfc408b7ab22673098ad49d88a79ed39e315b459f577a05d284370"
+  },
+  "coco_partial_finetune.json": {
+    "original_path": "data/segmentation/round2/finetune_comparison.json",
+    "sha256": "9ef3c9529319cca941408da3257ed7c9a55cbf550d97994ed2a47004e2bdd159"
+  },
+  "coco_label_audit.json": {
+    "original_path": "data/segmentation/round2/label_audit.json",
+    "sha256": "025f0ad5cdc88e1299fb8dc254093dc40ab45efb4c44945f568bb5e3ba5090d2"
+  },
+  "npu_head_parity.json": {
+    "original_path": "data/segmentation/round2/npu/report.json",
+    "sha256": "61b8d6635f5bed955ebc941575dc9cb6308ede2e61dd34ff03a06497be34f53f"
+  },
+  "d435_summary.json": {
+    "original_path": "data/d435-training/final_summary.json",
+    "sha256": "908783d3970bf0d3db371a2595375463d41b565c3c0965d8b63a788bb34c97af"
+  },
+  "d435_history.json": {
+    "original_path": "runs/d435/d435-partial-heads-calibrated-v2/history.json",
+    "sha256": "c933dc0a7f0048fa3b666e3edeedcd05f49afbd57c95e944785517204f600c0a"
+  },
+  "d435_selection.json": {
+    "original_path": "runs/d435/d435-partial-heads-calibrated-v2/selection.json",
+    "sha256": "c44b5ee362bb4f41e9ec8d4f355cf91a5ad03dc42fa55867bc933581b97e2b63"
+  },
+  "d435_export.json": {
+    "original_path": "runs/d435/d435-partial-heads-calibrated-v2/export.json",
+    "sha256": "de50c8153fbac0f4df7f877ccf4022aa138d2e780cb30e8602aad47358f14295"
+  },
+  "d435_physical_test.json": {
+    "original_path": "data/d435-training/physical-test-audit/comparison.json",
+    "sha256": "f4ec79da8c1923c906974f91b4046f2dbd78af659064d3e77931d497c58e6900"
+  },
+  "d435_label_audit.json": {
+    "original_path": "data/d435-training/annotations/audit.json",
+    "sha256": "23b79296b1ea1e4c16f7e13f906e3654a1b317f74e777fcded6b2e1c25d6c56d"
+  },
+  "partial_loss_smoke.json": {
+    "original_path": "runs/d435/d435-calibrated-smoke-v3/smoke.json",
+    "sha256": "6acae3a1fc510e664daa7e76652d7032a741d1b80321ad49c3d1b99696305c0c"
+  }
+}

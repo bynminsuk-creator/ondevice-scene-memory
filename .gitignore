@@ -8,6 +8,7 @@ data/*
 *.db
 __pycache__/
 .venv/
+.venv-gpu/
 runs/
 /target/
 pipeline/target/

@@ -1,0 +1,176 @@
+{
+  "source_sha256": "245a8fbaee4bd376ac30faee5af7be45a63d02970f7a15f36f7d6ab29ef63318",
+  "images": 20,
+  "instances": 239,
+  "evaluation_id_overlap": 0,
+  "known_pixels": 1421743,
+  "unknown_pixels": 3880277,
+  "overlapping_instance_pixels": 27997,
+  "near_duplicate_pairs": 0,
+  "structural_checks_passed": true,
+  "exhaustive_annotation": false,
+  "expert_review": false,
+  "annotation_decisions_changed": false,
+  "rows": [
+    {
+      "id": 82122,
+      "instances": 13,
+      "known_pixels": 54929,
+      "unknown_pixels": 132571,
+      "overlap_pixels": 381,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 169262,
+      "instances": 3,
+      "known_pixels": 159294,
+      "unknown_pixels": 159426,
+      "overlap_pixels": 35,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 190914,
+      "instances": 15,
+      "known_pixels": 35725,
+      "unknown_pixels": 104775,
+      "overlap_pixels": 3580,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 371654,
+      "instances": 17,
+      "known_pixels": 47470,
+      "unknown_pixels": 225170,
+      "overlap_pixels": 3827,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 113097,
+      "instances": 15,
+      "known_pixels": 69896,
+      "unknown_pixels": 237304,
+      "overlap_pixels": 5,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 111289,
+      "instances": 17,
+      "known_pixels": 47025,
+      "unknown_pixels": 140475,
+      "overlap_pixels": 24,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 178785,
+      "instances": 5,
+      "known_pixels": 37827,
+      "unknown_pixels": 269373,
+      "overlap_pixels": 0,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 493843,
+      "instances": 9,
+      "known_pixels": 24455,
+      "unknown_pixels": 282745,
+      "overlap_pixels": 28,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 211586,
+      "instances": 4,
+      "known_pixels": 113637,
+      "unknown_pixels": 159643,
+      "overlap_pixels": 63,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 113058,
+      "instances": 9,
+      "known_pixels": 70055,
+      "unknown_pixels": 237145,
+      "overlap_pixels": 1421,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 146963,
+      "instances": 5,
+      "known_pixels": 57391,
+      "unknown_pixels": 130109,
+      "overlap_pixels": 871,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 99522,
+      "instances": 17,
+      "known_pixels": 70964,
+      "unknown_pixels": 236236,
+      "overlap_pixels": 640,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 297181,
+      "instances": 19,
+      "known_pixels": 94887,
+      "unknown_pixels": 212313,
+      "overlap_pixels": 233,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 492627,
+      "instances": 28,
+      "known_pixels": 70143,
+      "unknown_pixels": 237057,
+      "overlap_pixels": 1068,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 387685,
+      "instances": 9,
+      "known_pixels": 63504,
+      "unknown_pixels": 210416,
+      "overlap_pixels": 525,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 383787,
+      "instances": 6,
+      "known_pixels": 49945,
+      "unknown_pixels": 216295,
+      "overlap_pixels": 1,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 309003,
+      "instances": 27,
+      "known_pixels": 77103,
+      "unknown_pixels": 194897,
+      "overlap_pixels": 326,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 251315,
+      "instances": 11,
+      "known_pixels": 25035,
+      "unknown_pixels": 162465,
+      "overlap_pixels": 153,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 270956,
+      "instances": 7,
+      "known_pixels": 118165,
+      "unknown_pixels": 189035,
+      "overlap_pixels": 52,
+      "near_duplicate_annotation_pairs": []
+    },
+    {
+      "id": 461110,
+      "instances": 3,
+      "known_pixels": 134293,
+      "unknown_pixels": 142827,
+      "overlap_pixels": 14764,
+      "near_duplicate_annotation_pairs": []
+    }
+  ]
+}
