@@ -1,0 +1,37 @@
+{
+  "supervision": "CropFormer masks + SigLIP2 names; wall/floor/ceiling excluded",
+  "integration_smoke_only": false,
+  "evaluation": "Agreement with automatically generated teacher labels on a temporal holdout; not human-ground-truth accuracy",
+  "baseline": "${PROJECT_ROOT}/models/release-v1/ObjectSAM-416.pt",
+  "baseline_sha256": "2917144d060151f6ac0a7b7dcfeb55e4ee98148c51befb09bb8438ba028a5dd4",
+  "candidate": "${PROJECT_ROOT}/data/classroom-cropformer-siglip2/label-revision-20261207-v1/training/student/weights/best.pt",
+  "candidate_sha256": "61ed5a1eb01b441733562e7397d565284285ba213c2dae901d71bf60abae798a",
+  "baseline_metrics": {
+    "metrics/precision(B)": 0.4957471554341476,
+    "metrics/recall(B)": 0.4105831157528285,
+    "metrics/mAP50(B)": 0.43015723837283987,
+    "metrics/mAP50-95(B)": 0.2453782259252287,
+    "metrics/precision(M)": 0.48220736367332273,
+    "metrics/recall(M)": 0.36713664055700607,
+    "metrics/mAP50(M)": 0.36241931381433756,
+    "metrics/mAP50-95(M)": 0.17829848750044205,
+    "fitness": 0.42367671342567076
+  },
+  "candidate_metrics": {
+    "metrics/precision(B)": 0.6836665862103691,
+    "metrics/recall(B)": 0.5532114882506527,
+    "metrics/mAP50(B)": 0.6220103411819785,
+    "metrics/mAP50-95(B)": 0.41711895211054006,
+    "metrics/precision(M)": 0.7224415953635737,
+    "metrics/recall(M)": 0.5345169712793734,
+    "metrics/mAP50(M)": 0.5944425135528975,
+    "metrics/mAP50-95(M)": 0.3715599573388772,
+    "fitness": 0.7886789094494173
+  },
+  "split_counts": {
+    "train": 2664,
+    "temporal_gap": 457,
+    "val": 686
+  },
+  "production_model_replaced": false
+}

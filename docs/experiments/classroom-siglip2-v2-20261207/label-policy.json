@@ -1,0 +1,32 @@
+{
+  "frozen_at": "2026-12-07T19:03:19.935499+09:00",
+  "model": "siglip2-giant-opt-patch16-384",
+  "kind": "weighted scores of independently regularized region and interior heads",
+  "calibration_masks": 47,
+  "context_weight": 0.5,
+  "lofo": {
+    "n": 47,
+    "correct": 46,
+    "background_total": 15,
+    "background_excluded": 14,
+    "objects_total": 32,
+    "objects_kept": 32,
+    "balanced_accuracy": 0.9666666666666667
+  },
+  "threshold": 0.1,
+  "prospective_gate": {
+    "background_recall_min": 0.9,
+    "object_retention_min": 0.95
+  },
+  "development": {},
+  "threshold_candidates": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "selection": "training-frame LOFO only; ties prefer conservative object retention",
+  "minimum_relabel_area": 4487,
+  "small_masks": "preserve original SigLIP2 v1 labels outside calibration area support",
+  "updated_before_test_at": "2026-12-07T19:06:36.150372+09:00"
+}

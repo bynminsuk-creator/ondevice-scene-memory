@@ -1,0 +1,102 @@
+{
+  "models": {
+    "original": {
+      "path": "${PROJECT_ROOT}/models/release-v1/ObjectSAM-416.pt",
+      "sha256": "2917144d060151f6ac0a7b7dcfeb55e4ee98148c51befb09bb8438ba028a5dd4"
+    },
+    "v1": {
+      "path": "${PROJECT_ROOT}/data/classroom-cropformer-siglip2/training/student/weights/best.pt",
+      "sha256": "f8d65487ed13456f96cc2065d846fcce07a4d74ca4880a4f86b63da42d53b799"
+    },
+    "v2": {
+      "path": "${PROJECT_ROOT}/data/classroom-cropformer-siglip2/label-revision-20261207-v1/training/student/weights/best.pt",
+      "sha256": "61ed5a1eb01b441733562e7397d565284285ba213c2dae901d71bf60abae798a"
+    }
+  },
+  "not_human_ground_truth": true,
+  "same_recording_as_training": true,
+  "references": {
+    "v1_auto": {
+      "samples": "${PROJECT_ROOT}/data/classroom-cropformer-siglip2/labeled-b32-gray/samples.json",
+      "sha256": "50dd1e8c9326f0cea53d8666ca63d84076920360832871da558edde2c39a97ff",
+      "validation_frames": 686
+    },
+    "v2_auto": {
+      "samples": "${PROJECT_ROOT}/data/classroom-cropformer-siglip2/label-revision-20261207-v1/labeled-v2-fusion-supported/samples.json",
+      "sha256": "e45439a8e46aabfdbf65238234c4295886ff051c97a94a8eda13d7a59f36f85c",
+      "validation_frames": 686
+    }
+  },
+  "metrics": {
+    "v1_auto": {
+      "original": {
+        "metrics/precision(B)": 0.48885875800407724,
+        "metrics/recall(B)": 0.4099930074572922,
+        "metrics/mAP50(B)": 0.4278450627370901,
+        "metrics/mAP50-95(B)": 0.24313522536015114,
+        "metrics/precision(M)": 0.47637547587612994,
+        "metrics/recall(M)": 0.36409168376752116,
+        "metrics/mAP50(M)": 0.35874636654130654,
+        "metrics/mAP50-95(M)": 0.17691283750657388,
+        "fitness": 0.420048062866725
+      },
+      "v1": {
+        "metrics/precision(B)": 0.6722616587413279,
+        "metrics/recall(B)": 0.5497063832582689,
+        "metrics/mAP50(B)": 0.6177625551540677,
+        "metrics/mAP50-95(B)": 0.40833038367866104,
+        "metrics/precision(M)": 0.704046056259221,
+        "metrics/recall(M)": 0.5249556537163925,
+        "metrics/mAP50(M)": 0.5797553619026856,
+        "metrics/mAP50-95(M)": 0.3577979118079937,
+        "fitness": 0.7661282954866547
+      },
+      "v2": {
+        "metrics/precision(B)": 0.6758101407745993,
+        "metrics/recall(B)": 0.5489896003617265,
+        "metrics/mAP50(B)": 0.6105464869405386,
+        "metrics/mAP50-95(B)": 0.408490355712102,
+        "metrics/precision(M)": 0.7093893776913155,
+        "metrics/recall(M)": 0.5285381378039025,
+        "metrics/mAP50(M)": 0.5780413091123136,
+        "metrics/mAP50-95(M)": 0.3618017265455811,
+        "fitness": 0.7702920822576831
+      }
+    },
+    "v2_auto": {
+      "original": {
+        "metrics/precision(B)": 0.4957471554341476,
+        "metrics/recall(B)": 0.4105831157528285,
+        "metrics/mAP50(B)": 0.43015723837283987,
+        "metrics/mAP50-95(B)": 0.2453782259252287,
+        "metrics/precision(M)": 0.48220736367332273,
+        "metrics/recall(M)": 0.36713664055700607,
+        "metrics/mAP50(M)": 0.36241931381433756,
+        "metrics/mAP50-95(M)": 0.17829848750044205,
+        "fitness": 0.42367671342567076
+      },
+      "v1": {
+        "metrics/precision(B)": 0.6756108330421102,
+        "metrics/recall(B)": 0.5495213228894691,
+        "metrics/mAP50(B)": 0.6206477495364022,
+        "metrics/mAP50-95(B)": 0.41091473121717853,
+        "metrics/precision(M)": 0.7079103307190365,
+        "metrics/recall(M)": 0.5296075216825062,
+        "metrics/mAP50(M)": 0.5857686114823509,
+        "metrics/mAP50-95(M)": 0.36089007434166387,
+        "fitness": 0.7718048055588425
+      },
+      "v2": {
+        "metrics/precision(B)": 0.6836665862103691,
+        "metrics/recall(B)": 0.5532114882506527,
+        "metrics/mAP50(B)": 0.6220103411819785,
+        "metrics/mAP50-95(B)": 0.41711895211054006,
+        "metrics/precision(M)": 0.7224415953635737,
+        "metrics/recall(M)": 0.5345169712793734,
+        "metrics/mAP50(M)": 0.5944425135528975,
+        "metrics/mAP50-95(M)": 0.3715599573388772,
+        "fitness": 0.7886789094494173
+      }
+    }
+  }
+}

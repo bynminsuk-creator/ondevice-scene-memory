@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "frames": 3807,
+    "masks_named": 275488,
+    "kept": 111462,
+    "confident_background": 5920,
+    "revised_by_fusion": 36802,
+    "keep_to_exclude": 2989,
+    "exclude_to_keep": 1858
+  },
+  "elapsed_seconds": 4248.059709615998,
+  "phase": "completed",
+  "completed": true,
+  "integration_test_only": false,
+  "policy_sha256": "f177f12285224e81095593f93fcb05a614eb2a17a5fd8f10837d2dc553af98fe",
+  "policy_dir": "${PROJECT_ROOT}/data/classroom-cropformer-siglip2/label-revision-20261207-v1/frozen-policy",
+  "source_labels_sha256": "27b468c269fbb7ca90b822844d617944e127438d1a9981cd00719d142ec10c1f",
+  "input_ftl_sha256": "5a25602c67c36ef2252b31ed2055c4831255524b0b211fd5c2b3c73afff9cb2f",
+  "limit": 0,
+  "minimum_relabel_area": 4487,
+  "batch": 16,
+  "calibration_reference": "47 AI-reviewed masks from training frames only",
+  "not_unchanged_zero_shot_siglip": true,
+  "model": "frozen SigLIP2 giant + calibrated region/interior heads",
+  "integrity_passed": true,
+  "samples_sha256": "e45439a8e46aabfdbf65238234c4295886ff051c97a94a8eda13d7a59f36f85c"
+}
