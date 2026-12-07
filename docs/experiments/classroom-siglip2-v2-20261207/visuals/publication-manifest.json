@@ -1,0 +1,163 @@
+{
+  "created_at": "2026-12-08T00:21:04.887353+09:00",
+  "user_instruction": "현재까지 진행상황 깃허브에 올렸지? 이런 사진결과들도 올려야한다",
+  "authorized_RGB_composite_result_publication": true,
+  "original_video_or_frame_directories_included": false,
+  "model_predictions_or_reported_metrics_modified": false,
+  "composite_JPEG_count": 19,
+  "predicted_cutout_PNG_count": 6,
+  "background_regions": 11,
+  "object_visualization_frames": 6,
+  "files": [
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/background-summary.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/벽오검출_실제사진_대표3장.jpg",
+      "sha256": "fb40914214640236d93648b69dfc2c09ba80dee3943c65a02d68104081bc8f07",
+      "bytes": 961150
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/objects-summary.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/원본_RGB_물체인식_실제예측.jpg",
+      "sha256": "d266ae6cfd33187cc066ca0d7bbca45cf696435c7a7a62684eb51b72eeec5d30",
+      "bytes": 617267
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/case-02-frame-02740.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/비교사진/02_02740_배경오검출_전후.jpg",
+      "sha256": "6f1a4a4b9b40f38d899f750a2c2889f5e05d11d9f1e457f3f261584c49d1eb49",
+      "bytes": 314708
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/case-05-frame-02860.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/비교사진/05_02860_배경오검출_전후.jpg",
+      "sha256": "4177bf2d6ea9d1bceb91cda414b352236218e232c11f6ab422b48e48f18633be",
+      "bytes": 335586
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/case-06-frame-02860.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/비교사진/06_02860_배경오검출_전후.jpg",
+      "sha256": "d61213636035e38c0e9e5930e7a4914831451144809a1df44a7e1c5db8cfcad3",
+      "bytes": 319549
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/case-09-frame-02980.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/비교사진/09_02980_배경오검출_전후.jpg",
+      "sha256": "0f66089fcd3000e247ab72fcd2791e974e3d16f961ed99e70ebd1dc74ccd7a56",
+      "bytes": 291225
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/case-12-frame-02980.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/비교사진/12_02980_배경오검출_전후.jpg",
+      "sha256": "f1e2238b5159a6e690a4a9cf04a031c0ac19526e5c8f5a01d91493282aed10a5",
+      "bytes": 261763
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/case-13-frame-03090.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/비교사진/13_03090_배경오검출_전후.jpg",
+      "sha256": "1a65f36800cda6ada407ef87f6fb9c168f58c1548cafed31a6a5766ce5d24f67",
+      "bytes": 289483
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/case-15-frame-03090.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/비교사진/15_03090_배경오검출_전후.jpg",
+      "sha256": "c26777340b7e9ef644b6dc1d1ec910ca4f0913a89eb2955c5fc7018cf42cd154",
+      "bytes": 257623
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/case-18-frame-03165.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/비교사진/18_03165_배경오검출_전후.jpg",
+      "sha256": "e3892a96f4a53081eb52d3d8202ae4188a7f50088eb8f35ced05862fbf84b00e",
+      "bytes": 306882
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/case-21-frame-03165.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/비교사진/21_03165_배경오검출_전후.jpg",
+      "sha256": "59ab8391486452cb09a6d077d3e2d764a70f1bccd39e3a878d0c00a886e7d3a4",
+      "bytes": 299453
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/case-27-frame-03520.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/비교사진/27_03520_배경오검출_전후.jpg",
+      "sha256": "d31a21d102b32eae5b77429ae87a68c6ac8ece1bab2ee72844bc08bf4a516e01",
+      "bytes": 316346
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/background/case-28-frame-03520.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/background-evidence-20261208-v2/비교사진/28_03520_배경오검출_전후.jpg",
+      "sha256": "975e4914d53572e518c19a927f1316f2a0b39cbe248eededa42bb9b27abd9f18",
+      "bytes": 299736
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/frame-02740.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/비교사진/02740_원본_RGB_물체인식.jpg",
+      "sha256": "a608ab98917c0f4c890339686895e28f0b7f8b193f0138dfb87fe18ac291a9b8",
+      "bytes": 308107
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/cutout-02740.png",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/물체만_투명PNG/물체만_02740.png",
+      "sha256": "506325fed85467d9cfff7571f9fc5b74f927148ee7f95da886fd379e561e2c18",
+      "bytes": 351209
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/frame-02860.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/비교사진/02860_원본_RGB_물체인식.jpg",
+      "sha256": "44cb353a09388e6ff903978fbe05183e88250caa81ca79a4b3f111d70413561b",
+      "bytes": 291191
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/cutout-02860.png",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/물체만_투명PNG/물체만_02860.png",
+      "sha256": "b0fa4c69869f17bb830a65217f23f76e1246523f3b8d1736d6dd4fabfe4404eb",
+      "bytes": 375082
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/frame-02980.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/비교사진/02980_원본_RGB_물체인식.jpg",
+      "sha256": "7c13913a0a84769ff5295a863eea023f33f8278b2063e5bb46e548d3935f7bfa",
+      "bytes": 241317
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/cutout-02980.png",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/물체만_투명PNG/물체만_02980.png",
+      "sha256": "dbed7ef3a6dfb8db0420057d2e756830ece36e2548b02e2831dc32774ad63ee3",
+      "bytes": 316070
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/frame-03090.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/비교사진/03090_원본_RGB_물체인식.jpg",
+      "sha256": "7a4ad770023d17ab522b0f053f52b1036a3e5954873412db0b56cc49252fe9c9",
+      "bytes": 256370
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/cutout-03090.png",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/물체만_투명PNG/물체만_03090.png",
+      "sha256": "17904378de997f8337eede8a3a85a139dbc2eeb730e5a391ed2cc2271303da82",
+      "bytes": 301641
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/frame-03165.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/비교사진/03165_원본_RGB_물체인식.jpg",
+      "sha256": "34ef343c80b1ce30335d10206cd279c38ac02e5d44657a57b6a255f9d2b1d21c",
+      "bytes": 293553
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/cutout-03165.png",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/물체만_투명PNG/물체만_03165.png",
+      "sha256": "c54f5574162fdbef9e7a58c809206713babb71ee046e1a73ff1e72320ecc10b4",
+      "bytes": 334344
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/frame-03520.jpg",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/비교사진/03520_원본_RGB_물체인식.jpg",
+      "sha256": "ee6e8f2d0d0084ed671638eb38d988775d7acb3dd1d86e0dfd843e1121ba8f37",
+      "bytes": 273220
+    },
+    {
+      "published": "docs/experiments/classroom-siglip2-v2-20261207/visuals/objects/cutout-03520.png",
+      "source": "data/classroom-cropformer-siglip2/label-revision-20261207-v1/object-predictions-20261208-v2/물체만_투명PNG/물체만_03520.png",
+      "sha256": "7416517c804fd81fe66b32b1440f3c36808f79573c46652dc7ed1db0c9f44156",
+      "bytes": 338350
+    }
+  ]
+}

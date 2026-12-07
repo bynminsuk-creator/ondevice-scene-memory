@@ -1,0 +1,67 @@
+{
+  "model": "ObjectSAM classroom v2",
+  "model_sha256": "61ed5a1eb01b441733562e7397d565284285ba213c2dae901d71bf60abae798a",
+  "threshold": 0.35,
+  "actual_app_decoder": true,
+  "existing_background_evidence_pixels_verified": true,
+  "background_reference_used_to_remove_predictions": false,
+  "rgba_alpha_equals_predicted_union": true,
+  "foreground_RGB_pixels_unchanged": true,
+  "model_classes": [
+    "object"
+  ],
+  "representative_frames": [
+    2740,
+    3090
+  ],
+  "frames": [
+    {
+      "frame": 2740,
+      "prediction_masks": 13,
+      "image": "비교사진/02740_원본_RGB_물체인식.jpg",
+      "cutout": "물체만_투명PNG/물체만_02740.png",
+      "cached_predictions_sha256": "88b5033eeec67b84347cecfb1a1a499ec61224f62341f10cd62b6971d54a34f5",
+      "original_image_sha256": "092d5ea25272d3ecce4c35ec80c43371fe10dbf0ad4eb5238b98ad448b3432e6"
+    },
+    {
+      "frame": 2860,
+      "prediction_masks": 12,
+      "image": "비교사진/02860_원본_RGB_물체인식.jpg",
+      "cutout": "물체만_투명PNG/물체만_02860.png",
+      "cached_predictions_sha256": "d1c78e0ae99a9c24ff24028ada8378f029d133d173f4014097dc66c3c30e4b79",
+      "original_image_sha256": "e3fea7bec37b56a5b894d87d74212da3ee973bd5cf68dcfa3566332c7f6ec12e"
+    },
+    {
+      "frame": 2980,
+      "prediction_masks": 6,
+      "image": "비교사진/02980_원본_RGB_물체인식.jpg",
+      "cutout": "물체만_투명PNG/물체만_02980.png",
+      "cached_predictions_sha256": "90f894619443ac7a05e52f891cd86b838746bdd67fac8fab7d44b96078f7191c",
+      "original_image_sha256": "428735421051a5ba852d20a7a8fc528035163f9a508e01f8da0a147279b3c29c"
+    },
+    {
+      "frame": 3090,
+      "prediction_masks": 19,
+      "image": "비교사진/03090_원본_RGB_물체인식.jpg",
+      "cutout": "물체만_투명PNG/물체만_03090.png",
+      "cached_predictions_sha256": "271fbef3917e9bfe8e011870b7ce904f84644d79fb84a1e5cdc420d255c03e9d",
+      "original_image_sha256": "bab720c4a625d4b6b479975602b4a28317f427aa8a90e4707e24fe281d982405"
+    },
+    {
+      "frame": 3165,
+      "prediction_masks": 41,
+      "image": "비교사진/03165_원본_RGB_물체인식.jpg",
+      "cutout": "물체만_투명PNG/물체만_03165.png",
+      "cached_predictions_sha256": "661123188ddc16b3e92b3f4a5eac0508e16f109870d265ebae1f13517afe3173",
+      "original_image_sha256": "c207cffb59fbd134ff82f380ab79a7b124f293ab495b417aced69aa4a1fb140b"
+    },
+    {
+      "frame": 3520,
+      "prediction_masks": 22,
+      "image": "비교사진/03520_원본_RGB_물체인식.jpg",
+      "cutout": "물체만_투명PNG/물체만_03520.png",
+      "cached_predictions_sha256": "c0fc3eb1351d00a9b1792e2986e15fe7a435381f4b457825d9a5a56419150f56",
+      "original_image_sha256": "22777637952882f40b8a69a4581fc63220a5c06115e63aba614b24e2fe3b3669"
+    }
+  ]
+}

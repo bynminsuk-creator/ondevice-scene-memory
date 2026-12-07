@@ -1,5 +1,15 @@
 # 물체 공간 기억 — 손카메라로 훑으면 보드가 방을 3D로 기억한다
 
+## 교실 재학습 최신 결과 · 2026-12-08
+
+[코드·수치·실제 사진 보고서](docs/experiments/classroom-siglip2-v2-20261207/README.md) · [전체 사진 결과](docs/experiments/classroom-siglip2-v2-20261207/visuals/README.md)
+
+3,807장 라벨 수정·10 epoch 학습·동일 기준 평가와 후보 가중치 게시 완료. 기존 배포 모델은 보존했다.
+AI 검수 배경 11영역 평균 피복 27.56%→1.78%. 새 촬영 평가와 보드 검증은 남았다.
+
+![배경 오검출 실제 비교](docs/experiments/classroom-siglip2-v2-20261207/visuals/background/background-summary.jpg)
+
+
 [변경 기록(CHANGELOG)](CHANGELOG.md)
 
 [온디바이스 AI 5가지 과제 진행 현황](docs/five_tasks_status.md) · [D435 컴퓨터실 파인튜닝 결과](docs/d435_finetuning.md)

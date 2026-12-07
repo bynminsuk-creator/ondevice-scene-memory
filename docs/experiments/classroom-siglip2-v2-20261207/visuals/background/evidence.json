@@ -1,0 +1,135 @@
+{
+  "complete": true,
+  "background_regions": 11,
+  "source_frames": 6,
+  "score_threshold": 0.35,
+  "source_evaluation_sha256": "915ba1baa401f2979cb245ce8aaadda031e6fd412824996fe8e3c5ba5c026a11",
+  "reference_sha256": "1596445ebea31729d3f5c87ae4f03c8563b554f2a2232d67df9cb4c0c01e0629",
+  "model_sha256": {
+    "v1": "f8d65487ed13456f96cc2065d846fcce07a4d74ca4880a4f86b63da42d53b799",
+    "v2": "61ed5a1eb01b441733562e7397d565284285ba213c2dae901d71bf60abae798a"
+  },
+  "detector": {
+    "v1": {
+      "decoder": "actual pipeline/src/seg.rs via evaluation-only Rust C bridge",
+      "seg_source_sha256": "48101fec37bf8cce6e10d76cf5143c0b9e9f6db0cf6dd1760dd4a229bfeb358e",
+      "backend": "torch",
+      "confidence_comparison": ">=",
+      "minimum_area_filter": false,
+      "limitations": "Frame segmentation only; excludes 3D fragment filtering and object merging."
+    },
+    "v2": {
+      "decoder": "actual pipeline/src/seg.rs via evaluation-only Rust C bridge",
+      "seg_source_sha256": "48101fec37bf8cce6e10d76cf5143c0b9e9f6db0cf6dd1760dd4a229bfeb358e",
+      "backend": "torch",
+      "confidence_comparison": ">=",
+      "minimum_area_filter": false,
+      "limitations": "Frame segmentation only; excludes 3D fragment filtering and object merging."
+    }
+  },
+  "every_saved_roi_pixel_count_matches": true,
+  "mean_background_coverage": {
+    "v1": 0.27560692316669794,
+    "v2": 0.017762203824008383
+  },
+  "illustrative_examples": [
+    9,
+    13,
+    27
+  ],
+  "all_regions_in_gallery": true,
+  "not_independent_human_ground_truth": true,
+  "original_images_uploaded": true,
+  "rows": [
+    {
+      "number": 2,
+      "frame": 2740,
+      "kind": "벽",
+      "image": "비교사진/02_02740_배경오검출_전후.jpg",
+      "before": 0.015250321973955884,
+      "after": 0.012224788928184476
+    },
+    {
+      "number": 5,
+      "frame": 2860,
+      "kind": "벽",
+      "image": "비교사진/05_02860_배경오검출_전후.jpg",
+      "before": 0.00883451782353437,
+      "after": 0.012977892637433635
+    },
+    {
+      "number": 6,
+      "frame": 2860,
+      "kind": "바닥",
+      "image": "비교사진/06_02860_배경오검출_전후.jpg",
+      "before": 0.01042953975208778,
+      "after": 0.014586376062614688
+    },
+    {
+      "number": 9,
+      "frame": 2980,
+      "kind": "벽",
+      "image": "비교사진/09_02980_배경오검출_전후.jpg",
+      "before": 0.9838255821682582,
+      "after": 0.008663284071521947
+    },
+    {
+      "number": 12,
+      "frame": 2980,
+      "kind": "바닥",
+      "image": "비교사진/12_02980_배경오검출_전후.jpg",
+      "before": 0.9603039341002698,
+      "after": 0.018924868626615538
+    },
+    {
+      "number": 13,
+      "frame": 3090,
+      "kind": "벽",
+      "image": "비교사진/13_03090_배경오검출_전후.jpg",
+      "before": 0.6443833368445563,
+      "after": 0.013527448523623139
+    },
+    {
+      "number": 15,
+      "frame": 3090,
+      "kind": "바닥",
+      "image": "비교사진/15_03090_배경오검출_전후.jpg",
+      "before": 0.06894108670772249,
+      "after": 0.014496702817592239
+    },
+    {
+      "number": 18,
+      "frame": 3165,
+      "kind": "바닥",
+      "image": "비교사진/18_03165_배경오검출_전후.jpg",
+      "before": 0.003942561579918255,
+      "after": 0.005298947444569031
+    },
+    {
+      "number": 21,
+      "frame": 3165,
+      "kind": "천장",
+      "image": "비교사진/21_03165_배경오검출_전후.jpg",
+      "before": 0.08353969410050983,
+      "after": 0.07891478514202477
+    },
+    {
+      "number": 27,
+      "frame": 3520,
+      "kind": "벽",
+      "image": "비교사진/27_03520_배경오검출_전후.jpg",
+      "before": 0.24211577126949088,
+      "after": 0.009771803776556107
+    },
+    {
+      "number": 28,
+      "frame": 3520,
+      "kind": "바닥",
+      "image": "비교사진/28_03520_배경오검출_전후.jpg",
+      "before": 0.01010980851337265,
+      "after": 0.005997344033356656
+    }
+  ],
+  "publication_scope": "user-authorized composite result panels, not standalone original frame folders",
+  "source_figure_bytes_unchanged": true
+}

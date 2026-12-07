@@ -32,6 +32,16 @@ probe/check/select 이름의 스크립트는 채택하지 않은 실험도 포�
 원본 RGB는 기존 프로젝트 recordings-v1의 ds_1118_121652에서 준비하고 manifest의 SHA256을 검증한다.
 프리릴리스의 재현 묶음을 프로젝트 루트에 풀고 samples.json의 경로 변수를 실제 루트로 치환한다.
 재현 묶음에는 v1/v2 인스턴스 맵·이름·분할 목록, CF FTL, 판정기/텍스트 특징과 수치 참조가 있다.
-원본 교실 사진/영상과 공식 대용량 선생 가중치는 재배포하지 않는다.
+원본 영상·개별 RGB 프레임 폴더 전체와 공식 대용량 선생 가중치는 재배포하지 않는다. 사용자 요청으로 RGB가 포함된 결과 사진은 아래에 공개했다.
 앱 마스크 해독 비교 전에 `scripts/segmentation/build_bridge.py`로 Rust 평가 라이브러리를 빌드한다.
 자동 업로드는 사용자가 명시적으로 요청한 이번 실행에만 적용된다. main 병합/배포는 수행하지 않는다.
+
+## 실제 사진 결과 (2026-12-08 추가)
+
+![배경 오검출 전후](visuals/background/background-summary.jpg)
+
+![원본 RGB 위의 물체 인식](visuals/objects/objects-summary.jpg)
+
+[전체 사진 보기](visuals/README.md) · [배경 11영역 전부](visuals/background/README.md) · [물체 인식 6장](visuals/objects/README.md).
+사용자 요청으로 RGB가 포함된 결과 패널과 물체 예측 PNG를 추가 공개했다. 원본 영상/프레임 폴더 전체는 포함하지 않는다.
+사진 원본 바이트와 모델 예측은 바꾸지 않았다. 모델 결과의 분리/병합 오류도 그대로 보인다.
