@@ -1,0 +1,135 @@
+diff --git a/main.py b/main.py
+index 20cfbbc..e18ac84 100644
+--- a/main.py
++++ b/main.py
+@@ -183,7 +183,9 @@ if __name__ == "__main__":
+             intrinsics["calibration"],
+         )
+ 
+-    keyframes = SharedKeyframes(manager, h, w)
++    # Capacity follows this pilot's input size instead of allocating 512 GPU
++    # keyframes up front. No observation or image resolution is removed.
++    keyframes = SharedKeyframes(manager, h, w, buffer=min(128, len(dataset) + 1))
+     states = SharedStates(manager, h, w)
+ 
+     if not args.no_viz:
+@@ -231,6 +233,8 @@ if __name__ == "__main__":
+     frames = []
+ 
+     while True:
++        if backend.exitcode is not None and backend.exitcode != 0:
++            raise RuntimeError(f"SLAM backend exited with code {backend.exitcode}")
+         mode = states.get_mode()
+         msg = try_get_msg(viz2main)
+         last_msg = msg if msg is not None else last_msg
+@@ -251,6 +255,8 @@ if __name__ == "__main__":
+             break
+ 
+         timestamp, img = dataset[i]
++        if i % 10 == 0:
++            print(f"PILOT_PROGRESS {i}/{len(dataset)} time={float(timestamp):.6f} keyframes={len(keyframes)}", flush=True)
+         if save_frames:
+             frames.append(img)
+ 
+@@ -286,6 +292,8 @@ if __name__ == "__main__":
+             states.queue_reloc()
+             # In single threaded mode, make sure relocalization happen for every frame
+             while config["single_thread"]:
++                if backend.exitcode is not None and backend.exitcode != 0:
++                    raise RuntimeError(f"Relocalization backend failed: {backend.exitcode}")
+                 with states.lock:
+                     if states.reloc_sem.value == 0:
+                         break
+@@ -299,6 +307,8 @@ if __name__ == "__main__":
+             states.queue_global_optimization(len(keyframes) - 1)
+             # In single threaded mode, wait for the backend to finish
+             while config["single_thread"]:
++                if backend.exitcode is not None and backend.exitcode != 0:
++                    raise RuntimeError(f"Optimization backend failed: {backend.exitcode}")
+                 with states.lock:
+                     if len(states.global_optimizer_tasks) == 0:
+                         break
+@@ -309,6 +319,9 @@ if __name__ == "__main__":
+             print(f"FPS: {FPS}")
+         i += 1
+ 
++    backend.join()
++    if backend.exitcode != 0:
++        raise RuntimeError(f"Backend failed with exit code {backend.exitcode}")
+     if dataset.save_results:
+         save_dir, seq_name = eval.prepare_savedir(args, dataset)
+         eval.save_traj(save_dir, f"{seq_name}.txt", dataset.timestamps, keyframes)
+@@ -321,6 +334,26 @@ if __name__ == "__main__":
+         eval.save_keyframes(
+             save_dir / "keyframes" / seq_name, dataset.timestamps, keyframes
+         )
++        # Retain actual per-keyframe geometry/confidence and final Sim3 states
++        # for independent source-view comparison; not just the display PLY.
++        import numpy as np
++        geometry = []
++        for index in range(len(keyframes)):
++            kf = keyframes[index]
++            geometry.append(dict(frame_id=kf.frame_id, timestamp=float(dataset.timestamps[kf.frame_id]),
++                                 sim3=kf.T_WC.data.cpu().numpy(),
++                                 xyz=kf.X_canon.cpu().numpy(),
++                                 rgb=(kf.uimg.cpu().numpy() * 255).astype(np.uint8),
++                                 confidence=kf.get_average_conf().cpu().numpy()))
++        torch.save(geometry, save_dir / f"{seq_name}_keyframes.pt")
++        import json
++        summary = dict(processed_frames=i, input_frames=len(dataset), keyframes=len(keyframes),
++                       keyframe_ids=[int(keyframes[j].frame_id) for j in range(len(keyframes))],
++                       final_frame_id=int(states.get_frame().frame_id),
++                       final_sim3=states.get_frame().T_WC.data.cpu().numpy().tolist(),
++                       edges_ii=list(states.edges_ii), edges_jj=list(states.edges_jj),
++                       GPU_peak_main_MiB=torch.cuda.max_memory_allocated() / 1024**2)
++        (save_dir / "tracking_summary.json").write_text(json.dumps(summary, indent=2))
+     if save_frames:
+         savedir = pathlib.Path(f"logs/frames/{datetime_now}")
+         savedir.mkdir(exist_ok=True, parents=True)
+diff --git a/mast3r_slam/dataloader.py b/mast3r_slam/dataloader.py
+index 35e6f9d..8e5c886 100644
+--- a/mast3r_slam/dataloader.py
++++ b/mast3r_slam/dataloader.py
+@@ -272,6 +272,11 @@ class RGBFiles(MonocularDataset):
+         self.dataset_path = pathlib.Path(dataset_path)
+         self.rgb_files = natsorted(list((self.dataset_path).glob("*.png")))
+         self.timestamps = np.arange(0, len(self.rgb_files)).astype(self.dtype) / 30.0
++        timestamp_file = self.dataset_path / "timestamps.txt"
++        if timestamp_file.exists():
++            self.timestamps = np.loadtxt(timestamp_file, ndmin=1).astype(np.float64)
++            if len(self.timestamps) != len(self.rgb_files):
++                raise ValueError("RGB files and source timestamps disagree")
+ 
+ 
+ class Intrinsics:
+diff --git a/setup.py b/setup.py
+index ee79545..49be8d8 100644
+--- a/setup.py
++++ b/setup.py
+@@ -28,12 +28,7 @@ if has_cuda:
+     sources.append("mast3r_slam/backend/src/matching_kernels.cu")
+     extra_compile_args["nvcc"] = [
+         "-O3",
+-        "-gencode=arch=compute_60,code=sm_60",
+-        "-gencode=arch=compute_61,code=sm_61",
+-        "-gencode=arch=compute_70,code=sm_70",
+-        "-gencode=arch=compute_75,code=sm_75",
+-        "-gencode=arch=compute_80,code=sm_80",
+-        "-gencode=arch=compute_86,code=sm_86",
++        "-gencode=arch=compute_89,code=sm_89",
+     ]
+     ext_modules = [
+         CUDAExtension(
+diff --git a/thirdparty/mast3r/dust3r/croco/models/curope/setup.py b/thirdparty/mast3r/dust3r/croco/models/curope/setup.py
+index 230632e..b0a971c 100644
+--- a/thirdparty/mast3r/dust3r/croco/models/curope/setup.py
++++ b/thirdparty/mast3r/dust3r/croco/models/curope/setup.py
+@@ -6,7 +6,7 @@ from torch import cuda
+ from torch.utils.cpp_extension import BuildExtension, CUDAExtension
+ 
+ # compile for all possible CUDA architectures
+-all_cuda_archs = cuda.get_gencode_flags().replace('compute=','arch=').split()
++all_cuda_archs = ['-gencode', 'arch=compute_89,code=sm_89']
+ # alternatively, you can list cuda archs that you want, eg:
+ # all_cuda_archs = [
+     # '-gencode', 'arch=compute_70,code=sm_70',
