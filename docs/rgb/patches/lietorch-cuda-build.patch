@@ -1,0 +1,25 @@
+diff --git a/setup.py b/setup.py
+index c75903f..b2bf01d 100644
+--- a/setup.py
++++ b/setup.py
+@@ -24,19 +24,7 @@ setup(
+                 "nvcc": ["-O2"],
+             }),
+ 
+-        CUDAExtension("lietorch_extras", 
+-            sources=[
+-                "lietorch/extras/altcorr_kernel.cu",
+-                "lietorch/extras/corr_index_kernel.cu",
+-                "lietorch/extras/se3_builder.cu",
+-                "lietorch/extras/se3_inplace_builder.cu",
+-                "lietorch/extras/se3_solver.cu",
+-                "lietorch/extras/extras.cpp",
+-            ],
+-            extra_compile_args={
+-                "cxx": ["-O2"], 
+-                "nvcc": ["-O2"],
+-            }),
++
+     ],
+     cmdclass={ "build_ext": BuildExtension }
+ )

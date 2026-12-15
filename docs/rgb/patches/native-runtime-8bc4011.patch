@@ -1,0 +1,787 @@
+diff --git a/Cargo.lock b/Cargo.lock
+index 7467ede..a445c55 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -151,18 +151,6 @@ version = "0.13.1"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "9e1b586273c5702936fe7b7d6896644d8be71e6314cfe09d3167c95f712589e8"
+ 
+-[[package]]
+-name = "base64"
+-version = "0.23.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5"
+-
+-[[package]]
+-name = "base64ct"
+-version = "1.8.3"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "2af50177e190e07a26ab74f8b1efbfe2ef87da2116221318cb1c2e82baf7de06"
+-
+ [[package]]
+ name = "bit-set"
+ version = "0.8.0"
+@@ -223,12 +211,6 @@ version = "0.1.0"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "8f1fe948ff07f4bd06c30984e69f5b4899c516a3ef74f34df92a2df2ab535495"
+ 
+-[[package]]
+-name = "bytes"
+-version = "1.12.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04"
+-
+ [[package]]
+ name = "castaway"
+ version = "0.2.4"
+@@ -286,22 +268,6 @@ dependencies = [
+  "static_assertions",
+ ]
+ 
+-[[package]]
+-name = "core-foundation"
+-version = "0.10.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "b2a6cd9ae233e7f62ba4e9353e81a88df7fc8a5987b8d445b4d90c879bd156f6"
+-dependencies = [
+- "core-foundation-sys",
+- "libc",
+-]
+-
+-[[package]]
+-name = "core-foundation-sys"
+-version = "0.8.7"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "773648b94d0e5d620f64f280777445740e61fe701025087ec8b57f45c791888b"
+-
+ [[package]]
+ name = "crc32fast"
+ version = "1.5.4"
+@@ -386,16 +352,6 @@ dependencies = [
+  "serde",
+ ]
+ 
+-[[package]]
+-name = "der"
+-version = "0.8.3"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "6a996a108feb8b427a6e12fcf6af4aa83409b79d72c15337d7741368131ee004"
+-dependencies = [
+- "pem-rfc7468",
+- "zeroize",
+-]
+-
+ [[package]]
+ name = "derive_builder"
+ version = "0.20.2"
+@@ -453,16 +409,6 @@ dependencies = [
+  "syn 2.0.119",
+ ]
+ 
+-[[package]]
+-name = "errno"
+-version = "0.3.14"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
+-dependencies = [
+- "libc",
+- "windows-sys",
+-]
+-
+ [[package]]
+ name = "esaxx-rs"
+ version = "0.1.10"
+@@ -497,12 +443,6 @@ dependencies = [
+  "regex-syntax",
+ ]
+ 
+-[[package]]
+-name = "fastrand"
+-version = "2.5.0"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
+-
+ [[package]]
+ name = "fax"
+ version = "0.2.7"
+@@ -541,21 +481,6 @@ version = "1.0.7"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "3f9eec918d3f24069decb9af1554cad7c880e2da24a9afd88aca000531ab82c1"
+ 
+-[[package]]
+-name = "foreign-types"
+-version = "0.3.2"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "f6f339eb8adc052cd2ca78910fda869aefa38d22d5cb648e6485e4d3fc06f3b1"
+-dependencies = [
+- "foreign-types-shared",
+-]
+-
+-[[package]]
+-name = "foreign-types-shared"
+-version = "0.1.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "00b0228411908ca8685dba7fc2cdd70ec9990a6e753e89b6ac91a84c40fbaf4b"
+-
+ [[package]]
+ name = "getrandom"
+ version = "0.3.4"
+@@ -600,28 +525,6 @@ dependencies = [
+  "zerocopy",
+ ]
+ 
+-[[package]]
+-name = "hmac-sha256"
+-version = "1.1.15"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "1ad320b3b96fb2a455a0726d16efe0a5afdbd34b71dea5bc53b05ea057714d4e"
+-
+-[[package]]
+-name = "http"
+-version = "1.5.0"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "918d3568bebf352712bc2ef3d46a8bcf1a75b373be6539de198e9105cbbf9ce0"
+-dependencies = [
+- "bytes",
+- "itoa",
+-]
+-
+-[[package]]
+-name = "httparse"
+-version = "1.10.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "6dbf3de79e51f3d586ab4cb9d5c3e2c14aa28ed23d180cf89b4df0454a69cc87"
+-
+ [[package]]
+ name = "ident_case"
+ version = "1.0.1"
+@@ -726,6 +629,16 @@ dependencies = [
+  "cc",
+ ]
+ 
++[[package]]
++name = "libloading"
++version = "0.9.1"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "a1832accd5a4ca2795ace4d05d15c4039be15b62d3b950eff99746a990e3cc10"
++dependencies = [
++ "cfg-if",
++ "windows-link",
++]
++
+ [[package]]
+ name = "libm"
+ version = "0.2.16"
+@@ -741,12 +654,6 @@ dependencies = [
+  "cc",
+ ]
+ 
+-[[package]]
+-name = "linux-raw-sys"
+-version = "0.12.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "32a66949e030da00e8c7d4434b251670a91556f4144941d37452769c25d58a53"
+-
+ [[package]]
+ name = "log"
+ version = "0.4.35"
+@@ -768,12 +675,6 @@ version = "0.11.6"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "373f5eceeeab7925e0c1098212f2fbc4d416adec9d35051a6ab251e824c1854a"
+ 
+-[[package]]
+-name = "lzma-rust2"
+-version = "0.15.8"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "e20f57f9918e5bd7bc58c22cdd70a6afc7375d4dd9683af5f2b34bd3d2bba619"
+-
+ [[package]]
+ name = "macro_rules_attribute"
+ version = "0.2.3"
+@@ -910,23 +811,6 @@ dependencies = [
+  "syn 2.0.119",
+ ]
+ 
+-[[package]]
+-name = "native-tls"
+-version = "0.2.18"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "465500e14ea162429d264d44189adc38b199b62b1c21eea9f69e4b73cb03bbf2"
+-dependencies = [
+- "libc",
+- "log",
+- "openssl",
+- "openssl-probe",
+- "openssl-sys",
+- "schannel",
+- "security-framework",
+- "security-framework-sys",
+- "tempfile",
+-]
+-
+ [[package]]
+ name = "ndarray"
+ version = "0.17.2"
+@@ -1064,60 +948,17 @@ dependencies = [
+  "slam",
+ ]
+ 
+-[[package]]
+-name = "openssl"
+-version = "0.10.82"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "4de8111e94a56adca7ebfe6c365b6d42f99deb69b74b6becacd4204e2f193aa2"
+-dependencies = [
+- "bitflags",
+- "cfg-if",
+- "foreign-types",
+- "libc",
+- "openssl-macros",
+- "openssl-sys",
+-]
+-
+-[[package]]
+-name = "openssl-macros"
+-version = "0.1.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "a948666b637a0f465e8564c73e89d4dde00d72d4d473cc972f390fc3dcee7d9c"
+-dependencies = [
+- "proc-macro2",
+- "quote",
+- "syn 2.0.119",
+-]
+-
+-[[package]]
+-name = "openssl-probe"
+-version = "0.2.2"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "7e036b411754132fd6b74e94b74e9a13c5cf606fa93d1885c35860d3060820b1"
+-
+-[[package]]
+-name = "openssl-sys"
+-version = "0.9.118"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "19c413d6ec9ebaf5e1c829d355cb3e9f783778d700f135be0921d52fce3c60ae"
+-dependencies = [
+- "cc",
+- "libc",
+- "pkg-config",
+- "vcpkg",
+-]
+-
+ [[package]]
+ name = "ort"
+ version = "2.0.0-rc.15"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "37c87aa7a90b7ff3e0fe36cccd475df8d67f15f07f4d6c370c4b38464232813c"
+ dependencies = [
++ "libloading",
+  "ndarray",
+  "ort-sys",
+  "smallvec",
+  "tracing",
+- "ureq",
+ ]
+ 
+ [[package]]
+@@ -1125,11 +966,6 @@ name = "ort-sys"
+ version = "2.0.0-rc.15"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "8d22b0417f1838db5a3ac0b3f98dfe39f6fb73624aa0a27c6bbb5040b9c7db2b"
+-dependencies = [
+- "hmac-sha256",
+- "lzma-rust2",
+- "ureq",
+-]
+ 
+ [[package]]
+ name = "paste"
+@@ -1149,33 +985,12 @@ version = "0.2.3"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "2ee67f1008b1ba2321834326597b8e186293b049a023cdef258527550b9935b4"
+ 
+-[[package]]
+-name = "pem-rfc7468"
+-version = "1.0.0"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "a6305423e0e7738146434843d1694d621cce767262b2a86910beab705e4493d9"
+-dependencies = [
+- "base64ct",
+-]
+-
+-[[package]]
+-name = "percent-encoding"
+-version = "2.3.2"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
+-
+ [[package]]
+ name = "pin-project-lite"
+ version = "0.2.17"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd"
+ 
+-[[package]]
+-name = "pkg-config"
+-version = "0.3.34"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "f6b464fbc74e149a392436b17d523f769e057cb6877f6a5c4618bc6f11800548"
+-
+ [[package]]
+ name = "png"
+ version = "0.18.1"
+@@ -1481,28 +1296,6 @@ dependencies = [
+  "tools",
+ ]
+ 
+-[[package]]
+-name = "rustix"
+-version = "1.1.6"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa"
+-dependencies = [
+- "bitflags",
+- "errno",
+- "libc",
+- "linux-raw-sys",
+- "windows-sys",
+-]
+-
+-[[package]]
+-name = "rustls-pki-types"
+-version = "1.15.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "2f4925028c7eb5d1fcdaf196971378ed9d2c1c4efc7dc5d011256f76c99c0a96"
+-dependencies = [
+- "zeroize",
+-]
+-
+ [[package]]
+ name = "rustversion"
+ version = "1.0.23"
+@@ -1524,38 +1317,6 @@ dependencies = [
+  "bytemuck",
+ ]
+ 
+-[[package]]
+-name = "schannel"
+-version = "0.1.30"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "9cb23c424d8ee841bb4d813677ca237e2a610067d594fec130f87d6093495ab5"
+-dependencies = [
+- "windows-sys",
+-]
+-
+-[[package]]
+-name = "security-framework"
+-version = "3.7.0"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "b7f4bc775c73d9a02cde8bf7b2ec4c9d12743edf609006c7facc23998404cd1d"
+-dependencies = [
+- "bitflags",
+- "core-foundation",
+- "core-foundation-sys",
+- "libc",
+- "security-framework-sys",
+-]
+-
+-[[package]]
+-name = "security-framework-sys"
+-version = "2.17.0"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "6ce2691df843ecc5d231c0b14ece2acc3efb62c0a398c7e1d875f3983ce020e3"
+-dependencies = [
+- "core-foundation-sys",
+- "libc",
+-]
+-
+ [[package]]
+ name = "serde"
+ version = "1.0.229"
+@@ -1670,7 +1431,7 @@ version = "0.1.4"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "5851699c4033c63636f7ea4cf7b7c1f1bf06d0cc03cfb42e711de5a5c46cf326"
+ dependencies = [
+- "base64 0.13.1",
++ "base64",
+  "nom 7.1.3",
+  "serde",
+  "unicode-segmentation",
+@@ -1716,19 +1477,6 @@ dependencies = [
+  "unicode-ident",
+ ]
+ 
+-[[package]]
+-name = "tempfile"
+-version = "3.27.0"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
+-dependencies = [
+- "fastrand",
+- "getrandom 0.4.3",
+- "once_cell",
+- "rustix",
+- "windows-sys",
+-]
+-
+ [[package]]
+ name = "thiserror"
+ version = "2.0.21"
+@@ -1856,41 +1604,6 @@ version = "0.1.1"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "39ec24b3121d976906ece63c9daad25b85969647682eee313cb5779fdd69e14e"
+ 
+-[[package]]
+-name = "ureq"
+-version = "3.5.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "e7be76686bdf7198002062423ca0d8cf9b75a27c8e1de804513b97e97b555d9d"
+-dependencies = [
+- "base64 0.23.1",
+- "der",
+- "log",
+- "native-tls",
+- "percent-encoding",
+- "rustls-pki-types",
+- "ureq-proto",
+- "utf8-zero",
+- "webpki-root-certs",
+-]
+-
+-[[package]]
+-name = "ureq-proto"
+-version = "0.7.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "622dce33c252115466d83f63e9744a18f12b4406aae51a01c15ad8fcf1185eb3"
+-dependencies = [
+- "base64 0.23.1",
+- "http",
+- "httparse",
+- "log",
+-]
+-
+-[[package]]
+-name = "utf8-zero"
+-version = "0.8.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "b8c0a043c9540bae7c578c88f91dda8bd82e59ae27c21baca69c8b191aaf5a6e"
+-
+ [[package]]
+ name = "v_frame"
+ version = "0.3.9"
+@@ -1902,12 +1615,6 @@ dependencies = [
+  "wasm-bindgen",
+ ]
+ 
+-[[package]]
+-name = "vcpkg"
+-version = "0.2.15"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "accd4ea62f7bb7a82fe23066fb0957d48ef677f6eeb8215f372f52e48bb32426"
+-
+ [[package]]
+ name = "version_check"
+ version = "0.9.5"
+@@ -1967,15 +1674,6 @@ dependencies = [
+  "unicode-ident",
+ ]
+ 
+-[[package]]
+-name = "webpki-root-certs"
+-version = "1.0.11"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "e49d0e65abc00c142e8f9428da991da9f1a250c39be97459901eb12b9b49f62a"
+-dependencies = [
+- "rustls-pki-types",
+-]
+-
+ [[package]]
+ name = "weezl"
+ version = "0.1.12"
+@@ -1998,15 +1696,6 @@ version = "0.2.1"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
+ 
+-[[package]]
+-name = "windows-sys"
+-version = "0.61.2"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
+-dependencies = [
+- "windows-link",
+-]
+-
+ [[package]]
+ name = "wit-bindgen"
+ version = "0.57.1"
+@@ -2039,12 +1728,6 @@ dependencies = [
+  "syn 2.0.119",
+ ]
+ 
+-[[package]]
+-name = "zeroize"
+-version = "1.9.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "e13084392c5e4bc371903e2935a5eaeed24905a7511356b883835e18a78f6879"
+-
+ [[package]]
+ name = "zlib-rs"
+ version = "0.6.8"
+diff --git a/common/Cargo.toml b/common/Cargo.toml
+index f3b3da4..71bdafb 100644
+--- a/common/Cargo.toml
++++ b/common/Cargo.toml
+@@ -7,7 +7,7 @@ description = "ondevice 크레이트들이 함께 쓰는 것: 명령줄 읽기,
+ 
+ [dependencies]
+ image = { version = "0.25", default-features = false, features = ["png"] }
+-ort = { version = "=2.0.0-rc.15", optional = true }
++ort = { version = "=2.0.0-rc.15", optional = true, default-features = false, features = ["std", "ndarray", "api-23"] }
+ rayon = "1"
+ 
+ [features]
+diff --git a/pipeline/Cargo.toml b/pipeline/Cargo.toml
+index 28f2ec8..703dfd1 100644
+--- a/pipeline/Cargo.toml
++++ b/pipeline/Cargo.toml
+@@ -9,7 +9,7 @@ common = { path = "../common" }
+ image = "0.25"
+ lz4_flex = { version = "0.11", default-features = false, features = ["safe-encode", "checked-decode"] }
+ ndarray = { version = "0.17", optional = true }
+-ort = { version = "2.0.0-rc.15", optional = true }
++ort = { version = "=2.0.0-rc.15", optional = true, default-features = false, features = ["std", "ndarray", "api-23"] }
+ rayon = "1"
+ serde_json = "1.0.154"
+ # --slam: 위치 프로그램(slam)을 라이브러리로 부르고 장면을 메모리로 받음
+@@ -26,6 +26,9 @@ slam = { path = "../slam", features = ["rsdriver"] }
+ [features]
+ default = ["onnx"]
+ onnx = ["dep:ort", "dep:ndarray", "common/onnx", "sgview/search-onnx", "slam/onnx"]
++# PC RGB adapter: use an externally supplied ONNX Runtime shared library.
++# This avoids linking a prebuilt C++ runtime against a newer host libstdc++.
++runtime-dynamic = ["onnx", "ort/load-dynamic"]
+ # 윈도우 PC 그래픽카드(DirectML)로 ONNX 모델 실행
+ directml = ["onnx", "ort/directml"]
+ dxrt = ["common/dxrt", "sgview/dxrt", "slam/dxrt"]
+diff --git a/pipeline/src/main.rs b/pipeline/src/main.rs
+index 9eacdd7..0dcfc1a 100644
+--- a/pipeline/src/main.rs
++++ b/pipeline/src/main.rs
+@@ -2176,6 +2176,10 @@ fn pts_grid(a: &Args, k: [f64; 4], depth: &Depth, rgb: &[u8], w: usize, h: usize
+     use rayon::prelude::*;
+     let [fx, fy, cx, cy] = k;
+     let maxd = a.max_depth.min(a.pts_depth);
++    // Preserve the default sensor free-space range, while allowing an explicit
++    // larger surface range for predicted RGB depth. The old constant gate
++    // silently discarded every point beyond 4 m before --pts-depth was checked.
++    let observation_max = MAX_DEPTH_M.max(maxd);
+     let (step, off) = match part {
+         Some(p) => (a.scene_step * PTS_SUB, [(p % PTS_SUB) * a.scene_step, (p / PTS_SUB % PTS_SUB) * a.scene_step]),
+         None => (a.scene_step, [0, 0]),
+@@ -2213,7 +2217,7 @@ fn pts_grid(a: &Args, k: [f64; 4], depth: &Depth, rgb: &[u8], w: usize, h: usize
+             for gx in 0..gw {
+                 let u = off[0] + gx * step;
+                 let z = win[2 * w + u] as f64;
+-                if !(z > 0.2 && z < MAX_DEPTH_M) {
++                if !(z > 0.2 && z < observation_max) {
+                     continue;
+                 }
+                 fw[gx] = z as f32;
+@@ -3254,6 +3258,44 @@ fn catch_up(a: &Args, k: [f64; 4], rb: &mut Rebuilt, newer: Snap) {
+     rb.extra.extend(newer);
+ }
+ 
++#[cfg(test)]
++mod point_depth_tests {
++    use super::*;
++
++    fn plane(z: f32, extra: &[&str]) -> PtsGrid {
++        let argv = ["ondevice", "--out", "unused", "--seg", "none", "--embed", "none", "--scene-step", "1"]
++            .iter().chain(extra).map(|s| s.to_string()).collect();
++        let a = args(&common::cli::Argv::new(argv));
++        let (w, h) = (32, 24);
++        pts_grid(&a, [40., 40., 16., 12.], &Depth::M(vec![z; w*h]), &vec![128; w*h*3], w, h, None)
++    }
++
++    #[test]
++    fn explicit_range_accepts_far_plane_but_defaults_reject_it() {
++        let default = plane(5., &[]);
++        assert!(default.d.iter().all(|&z| z == 0.));
++        let extended = plane(5., &["--max-depth", "6", "--pts-depth", "6"]);
++        assert!(extended.d.iter().any(|&z| (z-5.).abs() < 1e-5));
++        // Both command-line caps must allow a surface; changing only one is insufficient.
++        let capped = plane(5., &["--max-depth", "6", "--pts-depth", "4"]);
++        assert!(capped.d.iter().all(|&z| z == 0.));
++        assert!(plane(6.5, &["--max-depth", "6", "--pts-depth", "6"]).d.iter().all(|&z| z == 0.));
++    }
++
++    #[test]
++    fn extending_range_preserves_near_plane_and_lower_cap_free_space() {
++        let near = plane(2.5, &[]);
++        let extended = plane(2.5, &["--max-depth", "6", "--pts-depth", "6"]);
++        assert!(near.d.iter().any(|&z| z > 0.));
++        assert_eq!(near.d, extended.d);
++        assert_eq!(near.rgb, extended.rgb);
++        assert_eq!(near.free, extended.free);
++        let lower = plane(3., &["--max-depth", "2", "--pts-depth", "2"]);
++        assert!(lower.d.iter().all(|&z| z == 0.));
++        assert!(lower.free.iter().any(|&z| (z-3.).abs() < 1e-5));
++    }
++}
++
+ #[cfg(test)]
+ mod erode_tests {
+     /// 바꾸기 전 식(새 버퍼 둘)
+diff --git a/slam/Cargo.toml b/slam/Cargo.toml
+index 927db8b..e4b8cb7 100644
+--- a/slam/Cargo.toml
++++ b/slam/Cargo.toml
+@@ -12,7 +12,7 @@ image = { version = "0.25", default-features = false, features = ["png"] }
+ rayon = "1"
+ rsdriver = { path = "../rsdriver", optional = true }
+ # 루프 · 재위치 신경망(PC): ONNX Runtime(common 과 같은 판)
+-ort = { version = "=2.0.0-rc.15", optional = true }
++ort = { version = "=2.0.0-rc.15", optional = true, default-features = false, features = ["std", "ndarray", "api-23"] }
+ 
+ [build-dependencies]
+ cc = "1"
+diff --git a/viewer/sgview/Cargo.toml b/viewer/sgview/Cargo.toml
+index e57a758..376b52b 100644
+--- a/viewer/sgview/Cargo.toml
++++ b/viewer/sgview/Cargo.toml
+@@ -8,7 +8,7 @@ description = "Native scene-graph viewer server (Rust, no Python / Spark-DSG): s
+ [dependencies]
+ serde_json = "1"
+ flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+-ort = { version = "=2.0.0-rc.15", optional = true }
++ort = { version = "=2.0.0-rc.15", optional = true, default-features = false, features = ["std", "ndarray", "api-23"] }
+ tokenizers = { version = "0.22", default-features = false, features = ["fancy-regex"], optional = true }
+ common = { path = "../../common" }
+ rayon = "1"
+diff --git a/viewer/sgview/assets/index.html b/viewer/sgview/assets/index.html
+index c4951c5..79ffd4b 100644
+--- a/viewer/sgview/assets/index.html
++++ b/viewer/sgview/assets/index.html
+@@ -295,6 +295,22 @@ const sun = new THREE.DirectionalLight(0xffffff, 0.45); sun.position.set(0.4, -0
+ const gMap = new THREE.Group(), gObjs = new THREE.Group(), gGraph = new THREE.Group(), gWalls = new THREE.Group(), gRobot = new THREE.Group();
+ scene.add(gMap, gObjs, gGraph, gWalls, gRobot);
+ const gScene = new THREE.Group(); scene.add(gScene);   // 3D map chunks: kept across object redraws, new chunks are appended
++// Optional exported environment mesh; the existing point-map UI stays the same.
++const gEnvironmentMesh = new THREE.Group(); scene.add(gEnvironmentMesh);
++let environmentMeshKey = "", environmentMeshToken = 0;
++function drawEnvironmentMesh() {
++  const spec = view && view.scene_mesh, key = spec ? spec.path + "|" + spec.stamp : "";
++  gEnvironmentMesh.visible = !!spec && opt("c_scene");
++  if (key === environmentMeshKey) return;
++  environmentMeshKey = key; const token = ++environmentMeshToken;
++  disposeGroup(gEnvironmentMesh);
++  if (!spec) return;
++  new THREE.GLTFLoader().load("/file/" + spec.path + "?v=" + encodeURIComponent(spec.stamp), gltf => {
++    if (token !== environmentMeshToken) { disposeGroup(gltf.scene); return; }
++    gltf.scene.traverse(o => { if (o.isMesh && o.material) { o.material.flatShading = true; o.material.needsUpdate = true; } });
++    gEnvironmentMesh.add(gltf.scene); invalidate();
++  }, undefined, error => { console.error("Environment mesh failed to load", error); });
++}
+ 
+ // ---------------- EDL (eye-dome lighting) ----------------
+ // Screen-space shading from the depth buffer, as in Potree (edl.fs, from CloudCompare qEDL): each pixel looks at 8 neighbours on a
+@@ -1299,6 +1315,7 @@ function octUpdate() {
+ }
+ 
+ function drawObjects() {  invalidate();
++  drawEnvironmentMesh();
+   objBoxes();   // map points give way to the registered objects
+   disposeGroup(gObjs);
+   gObjs.visible = true;
+@@ -1972,6 +1989,7 @@ renderer.domElement.addEventListener("pointerleave", () => { if (hoverId != null
+ // Content box: the point map when there is one, else the occupancy grid.
+ function contentBox() {
+   const b = new THREE.Box3();
++  if (view && view.scene_mesh && view.scene_mesh.bounds && opt("c_scene")) b.union(new THREE.Box3(new THREE.Vector3(...view.scene_mesh.bounds[0]), new THREE.Vector3(...view.scene_mesh.bounds[1])));
+   if (oct.box && opt("c_scene")) b.union(oct.box);
+   // the occupancy grid covers the whole map at once (the point map arrives node by node after a rebuild): fit to both
+   if (view && view.grid) {
+@@ -2046,6 +2064,7 @@ $("b_demo").onclick = () => { if (planMode && !controls.autoRotate) fitView(fals
+ // Each frame loads into a fresh <img> and replaces the shown one only when it has loaded, so a failed request keeps the last frame;
+ // a request with no answer in 3 s is dropped (one stuck request stalled the loop for good); the card hides only after 5 failures in a row
+ (function camLoop() {
++  if (QS.get("mesh") === "1") return;   // static mesh preview has no live camera feed
+   const box = $("cam"), hd = box.querySelector(".hd");
+   let fails = 0, last = 0;
+   function next() {
+@@ -2089,6 +2108,8 @@ $("b_panel").onclick = () => togglePanel();
+ $("b_q").onclick = () => { quality = quality === "high" ? "low" : "high"; applyQuality(); };
+ if (QS.get("ui") === "0") document.body.classList.add("ui-off");
+ if (QS.get("panel") === "1") togglePanel(true);
++if (QS.get("cam")) $("c_chase").checked = false;   // explicit review camera must stay where requested
++if (QS.get("mesh") === "1") for (const id of ["g_on", "c_labels", "c_cls", "c_boxes"]) $(id).checked = false;
+ if (QS.get("demo") === "1") setTimeout(() => setDemo(true), 0);
+ // ?cam=ex,ey,ez,tx,ty,tz: start camera (eye, target), for tests and demos
+ function camFromQuery() {
+@@ -2163,6 +2184,7 @@ function redrawObjects() { clearTimeout(objRedrawT); objRedrawT = 0; fillSelect(
+ function applyView(v) {
+   const first = !view;
+   view = v;
++  drawEnvironmentMesh();
+   // with a point map the objects are already in it (shape and colour): their own point clouds only speckle it, so start them off.
+   // Clicking an object still highlights its points.
+   // a coloured point map already shows the objects: their segment points start off then. The colourless map (default) keeps them on —
+diff --git a/slam/tests/rgb_bridge.rs b/slam/tests/rgb_bridge.rs
+new file mode 100644
+index 0000000..7cc7ebb
+--- /dev/null
++++ b/slam/tests/rgb_bridge.rs
+@@ -0,0 +1,53 @@
++//! Check the Python RGB adapter against the production Rust stream reader.
++use std::fs::File;
++use std::path::Path;
++
++#[test]
++#[ignore = "requires RGB_BRIDGE_DIR pointing to a generated RGB pilot"]
++fn reads_generated_rgb_estimates_without_sensor_input() {
++    let dir=std::env::var("RGB_BRIDGE_DIR").expect("RGB_BRIDGE_DIR");
++    let dir=Path::new(&dir);
++    let stream=std::env::var("RGB_BRIDGE_STREAM_FILE").unwrap_or_else(|_|"iphone_rgb.mmf".into());
++    let depth_dir=std::env::var("RGB_BRIDGE_DEPTH_DIR").unwrap_or_else(|_|"depth_estimated_mm".into());
++    let file=File::open(dir.join(stream)).unwrap();
++    let mut reader=slam::stream::Reader::new(std::io::BufReader::new(file));
++    let mut count=0;
++    let mut previous=-1.0;
++    let mut first=None;
++    while let Some(frame)=reader.recv() {
++        assert!(!frame.is_graph());
++        assert_eq!(frame.seq,count);
++        assert!(frame.t>previous);
++        assert_eq!((frame.width,frame.height),(640,360));
++        assert_eq!(frame.color.len(),640*360*3);
++        assert_eq!(frame.depth.len(),640*360);
++        assert_eq!(frame.depth_per_m,1000.0);
++        assert_eq!(frame.flags,slam::stream::GRAVITY);
++        assert!(frame.pose.iter().all(|v|v.is_finite()));
++        // Rotation must remain orthonormal after leveling and serialization.
++        for a in 0..3 {
++            for b in 0..3 {
++                let dot=(0..3).map(|k|frame.pose[4*a+k]*frame.pose[4*b+k]).sum::<f64>();
++                assert!((dot-if a==b{1.0}else{0.0}).abs()<1e-8);
++            }
++        }
++        previous=frame.t;
++        if first.is_none(){first=Some(frame);}
++        count+=1;
++    }
++    let names:Vec<_>=std::fs::read_dir(dir.join("rgb")).unwrap().filter_map(Result::ok).collect();
++    assert_eq!(count as usize,names.len());
++    let first=first.unwrap();
++    let rgb=image::open(dir.join("reference_first_rgb.png")).unwrap().to_rgb8().into_raw();
++    assert_eq!(&rgb[..],&first.color[..],"RGB channels or payload changed in the bridge");
++    // A denser stream mixes original and newly sampled file names. Its first
++    // chronological frame need not be the lexicographically first file.
++    let first_name=std::env::var("RGB_BRIDGE_FIRST_FRAME").unwrap_or_else(|_|{
++        let mut paths=names.iter().map(|f|f.path()).collect::<Vec<_>>();paths.sort();
++        paths[0].file_name().unwrap().to_str().unwrap().to_string()
++    });
++    let stem=Path::new(&first_name).file_stem().unwrap().to_str().unwrap();
++    let depth=image::open(dir.join(depth_dir).join(format!("{stem}.png"))).unwrap().to_luma16().into_raw();
++    assert_eq!(&depth[..],&first.depth[..],"Depth values changed across MMF1 encoding");
++    println!("Verified {count} RGB-derived frames using the final project's production reader");
++}

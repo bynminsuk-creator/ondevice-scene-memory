@@ -1,0 +1,38 @@
+[
+  {
+    "filename": "MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric.pth",
+    "bytes": 2754910614,
+    "sha256": "e28f91b488554653e2b46ddae9c78c1143e0bcb2e27d3e26cdb0b717f1568eb2",
+    "source": "https://download.europe.naverlabs.com/ComputerVision/MASt3R/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric.pth"
+  },
+  {
+    "filename": "MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric_retrieval_trainingfree.pth",
+    "bytes": 8399111,
+    "sha256": "000a324f06f9369ab3e32d03dd4b8a838d48e98e3f3bf9d7dd034dce1bfd4c50",
+    "source": "https://download.europe.naverlabs.com/ComputerVision/MASt3R/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric_retrieval_trainingfree.pth"
+  },
+  {
+    "filename": "MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric_retrieval_codebook.pkl",
+    "bytes": 268435691,
+    "sha256": "700af9e31ad0ca6159955dc80b4fd6e14234780b52f5c91884f6553991933c1a",
+    "source": "https://download.europe.naverlabs.com/ComputerVision/MASt3R/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric_retrieval_codebook.pkl"
+  },
+  {
+    "filename": "cuda_nvcc-linux-x86_64-12.1.105-archive.tar.xz",
+    "bytes": 44459684,
+    "sha256": "0b85f7eee17788abbd170b0b493c74ce2e9fd5a9604461b99c2c378165e1083b",
+    "source": "NVIDIA CUDA 12.1.1 redistribution manifest; download_mast3r_dependencies.py"
+  },
+  {
+    "filename": "cuda_cudart-linux-x86_64-12.1.105-archive.tar.xz",
+    "bytes": 984372,
+    "sha256": "6096ec878c8c443258d39c6e9cf2decef127f8aa8da594fdc5a336d047ab6bd9",
+    "source": "NVIDIA CUDA 12.1.1 redistribution manifest; download_mast3r_dependencies.py"
+  },
+  {
+    "filename": "cuda_cccl-linux-x86_64-12.1.109-archive.tar.xz",
+    "bytes": 1024940,
+    "sha256": "b84ef3ec3dc1b4891267be25846f0c3ed7f9fa84154d59eba805402b86991baa",
+    "source": "NVIDIA CUDA 12.1.1 redistribution manifest; download_mast3r_dependencies.py"
+  }
+]

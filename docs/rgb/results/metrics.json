@@ -1,0 +1,111 @@
+{
+  "snapshot_date": "2026-12-15",
+  "input": {
+    "rgb_only": true,
+    "sensor_depth": false,
+    "imu": false,
+    "video": "IMG_6077.mov",
+    "original_video_published": false,
+    "distance_units": "model-derived estimated units; physical scale not validated"
+  },
+  "selected_baseline": {
+    "method": "DA-V2 plus temporal depth consistency, original native viewer",
+    "frames": 100,
+    "fps": 5,
+    "points": 375910,
+    "adopted_as_default": true,
+    "artifact_sha256": {
+      "iphone_rgb_temporal.mmf": "479564c674a3345266b4272b5a793e1e17516ec68cd959e1235fbfb760e9be79",
+      "inputs.json": "3d2f592f6c74ad6931023af02b0544824b7bd00f04ae34c08c1240e93f4fa249",
+      "adapter_result.json": "cd0fdab29ee20b4aeff762da5e364c2d95d33e9d6534cad5c13fa2568635963f",
+      "memory_temporal/view.json": "c63f122b67c5589fa27764125687b796a9faa4bb3a59128eec8100763c15fb31"
+    }
+  },
+  "mast3r_20s": {
+    "status": "pilot_completed_not_adopted",
+    "input_frames": 100,
+    "processed_frames": 100,
+    "keyframes": 15,
+    "raw_points": 566733,
+    "fused_points": 162765,
+    "runtime_seconds": 48.61709118098952,
+    "total_GPU_peak_MiB": 6170,
+    "raw_render_support": {
+      "baseline": {
+        "rendered_support": 0.2736114728009259,
+        "color_consistent_support": 0.15804036458333334
+      },
+      "mast3r": {
+        "rendered_support": 0.32851671006944444,
+        "color_consistent_support": 0.1722486255787037
+      }
+    },
+    "fused_render_support": {
+      "baseline": {
+        "rendered_support": 0.2736114728009259,
+        "color_consistent_support": 0.15804036458333334
+      },
+      "mast3r": {
+        "rendered_support": 0.11769712094907407,
+        "color_consistent_support": 0.06373752170138888
+      }
+    },
+    "observation": "Raw geometry has visible layered surfaces; TSDF with two-view support reduces retained surface coverage. Neither establishes improvement over the selected baseline.",
+    "default_baseline_preserved": true,
+    "mesh_generated": false,
+    "Gazebo_updated": false
+  },
+  "observed_expansion": {
+    "status": "observed_gap_expansion_comparison",
+    "baseline_points": 566733,
+    "added_points": 204304,
+    "total_points": 771037,
+    "input_frames": 430,
+    "keyframes": 48,
+    "mapped_keyframe_time_range": [
+      0.0,
+      55.938333333
+    ],
+    "full_SLAM_tracking_interrupted": true,
+    "accepted_new_depth_views": 47,
+    "previous_points_and_colors_unchanged": true,
+    "previous_native_chunks_unchanged": true,
+    "previous_camera_path_unchanged": true,
+    "minimum_depth_and_RGB_support_views": 2,
+    "parallax_median_degrees": 3.882531607008815,
+    "added_points_parallax_above_2_degrees": 117189,
+    "mesh_generated": false,
+    "metric_accuracy_validated": false,
+    "adopted_as_default": false,
+    "limits": [
+      "Low parallax additions have greater depth uncertainty",
+      "Unseen surfaces and thin legs remain incomplete",
+      "The chosen original 100-frame baseline remains unchanged at port 8096"
+    ]
+  },
+  "local_table_surface": {
+    "status": "work_in_progress_failed_view_association_gate",
+    "seed_tables": 2,
+    "accepted_late_depth_views": 15,
+    "table_0_matched_views": 1,
+    "required_fit_views": 3,
+    "required_held_out_views": 2,
+    "corrected_mesh_generated": false,
+    "applied_to_viewer": false
+  },
+  "preservation_checks": {
+    "iphone_rgb_temporal.mmf": true,
+    "inputs.json": true,
+    "adapter_result.json": true,
+    "memory_temporal/view.json": true,
+    "original_checkpoint_all_native_files": true,
+    "previous_MASt3R_20s_all_native_files": true,
+    "default_viewer_still_original": true
+  },
+  "sources": [
+    "mast3r_pilot/pilot_assessment.json",
+    "mast3r_full/expansion_result.json",
+    "mast3r_full/preservation_checks.json",
+    "local_surface_rebuild/association_0.json"
+  ]
+}
